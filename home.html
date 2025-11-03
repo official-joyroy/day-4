@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        *{
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <main class="flex justify-center">
+        <div class="mockup-phone">
+            <div class="mockup-phone-camera"></div>
+                <div class="mockup-phone-display text-white grid place-content-center bg-neutral-400">
+                  <!-- baififolt paga start -->
+                   <div class="flex justify-center stats shadow">
+                     <div class="stat">
+                          <div class="stat-title">Total Page Views</div>
+                           <div id="acound-balenc" class="stat-value">8400</div>
+                     </div>
+                    </div>
+
+                    <div class="divider"></div>
+                   <!-- baidifolt page end -->
+                    <!-- fichars start -->
+                     <button id="sho-ad-money-form" class="btn btn-accent">addmoney</button>
+                     <button id="sho-cash-out-form" class="btn btn-accent">cashout</button>
+                     <button id="sho-trensjition-form" class="btn btn-accent">trangition</button>
+                     <div class="divider"></div>
+                     <!-- fichars end -->
+
+                   <!-- addmony form start  -->
+                    <fieldset id="add-mone-form" class=" fieldset">
+                       <label class="label">addmani</label>
+                       <input id="input-add-money" type="number" class="input" placeholder="addmani" />
+                       <label class="label">pin</label>
+                       <input id="input-pin-number" type="password" class="input" placeholder="pin number" />
+                       <button id="add-button-money" class="bg-green-400 btn btn-neutral mt-4">addmani</button>
+                    </fieldset>
+                    <!-- addmoni form end -->
+
+                    <!-- cash out form start  -->
+                     <fieldset id="cash-out-form" class="hidden fieldset">
+                       <label class="label">cash out</label>
+                       <input id="input-cash-out" type="number" class="input" placeholder="addmani" />
+                       <label class="label">pin</label>
+                       <input id="cash-out-pin-number" type="password" class="input" placeholder="pin number" />
+                       <button id="cash-out-button" class="bg-green-400 btn btn-neutral mt-4">chase out</button>
+                    </fieldset>
+                     <!-- chase out form end hear  -->
+
+                     <div id="trans-section" class="hidden">
+                        <h2 class="text-5xl text-center ">ranjtion history</h2>
+                     </div>
+
+
+                </div>
+        </div>
+    </main>
+    <script src="from.js"></script>
+    <script src="laibri.js"></script>
+    <script src="cashout.js"></script>
+    <script src="fichas.js"></script>
+</body>
+</html>
